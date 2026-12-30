@@ -23,3 +23,4 @@ Stati: `da scrivere`, `bozza` (in attesa di ok), `pubblicato AAAA-MM-GG`.
 | 12 | Docker Compose in produzione su un piccolo VPS con Nginx davanti | linux | Container, rete e reverse proxy | da scrivere |
 | 13 | Git hook utili per bloccare segreti e commit sbagliati | programming | Dove scatta ogni hook | da scrivere |
 | 14 | Un agente AI per l'amministrazione di sistema: cosa fargli fare e cosa no | ai | Agente, strumenti e punti di controllo | da scrivere |
+| 15 | Programmare con un modello locale: OpenCode e Ollama su Linux | ai | Agente, strumenti, server Ollama e modello | da scrivere |
