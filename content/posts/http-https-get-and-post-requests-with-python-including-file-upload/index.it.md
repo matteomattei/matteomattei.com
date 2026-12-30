@@ -3,6 +3,7 @@ title: Richieste HTTP/HTTPS GET e POST in Python 3 con upload di file usando sol
 seoTitle: GET e POST HTTP/HTTPS in Python 3 con upload, senza librerie
 description: Richieste GET e POST via HTTP e HTTPS in Python 3 usando solo la libreria standard (urllib.request), con una classe per l'upload multipart di file.
 date: '2016-05-26'
+lastmod: 2026-12-30
 url: /it/http-https-get-and-post-requests-with-python-including-file-upload/
 slug: http-https-get-and-post-requests-with-python-including-file-upload
 topic: programming
@@ -121,3 +122,5 @@ if not res.status in (200,201):
 print("POST RESPONSE")
 print(res.read().decode('utf-8'))
 ```
+
+Per inviare JSON a un modello linguistico in locale, vedi [un LLM in locale con Ollama su Linux](/it/run-a-local-llm-with-ollama-on-linux/).

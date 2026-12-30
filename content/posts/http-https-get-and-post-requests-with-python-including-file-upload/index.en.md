@@ -3,6 +3,7 @@ title: HTTP/HTTPS GET and POST requests in Python 3 including file upload with b
 seoTitle: Python 3 GET and POST over HTTP/HTTPS with file upload
 description: GET and POST requests over HTTP and HTTPS in Python 3 with only the standard library (urllib.request), including a multipart file upload class.
 date: '2016-05-26'
+lastmod: 2026-12-30
 url: /http-https-get-and-post-requests-with-python-including-file-upload/
 slug: http-https-get-and-post-requests-with-python-including-file-upload
 topic: programming
@@ -122,3 +123,4 @@ print("POST RESPONSE")
 print(res.read().decode('utf-8'))
 ```
 
+To send JSON to a local language model instead, see [running a local LLM with Ollama on Linux](/run-a-local-llm-with-ollama-on-linux/).
