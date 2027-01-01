@@ -24,3 +24,4 @@ Stati: `da scrivere`, `bozza` (in attesa di ok), `pubblicato AAAA-MM-GG`.
 | 13 | Git hook utili per bloccare segreti e commit sbagliati | programming | Dove scatta ogni hook | da scrivere |
 | 14 | Un agente AI per l'amministrazione di sistema: cosa fargli fare e cosa no | ai | Agente, strumenti e punti di controllo | da scrivere |
 | 15 | Programmare con un modello locale: OpenCode e Ollama su Linux | ai | Agente, strumenti, server Ollama e modello | da scrivere |
+| 16 | Creare un server MCP in Node.js e usarlo da Jan, Open WebUI e Claude | programming | Client, trasporti (stdio e HTTP), server MCP e strumenti | da scrivere |
