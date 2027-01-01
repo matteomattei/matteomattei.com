@@ -3,6 +3,7 @@ title: "Un LLM in locale con Ollama su Linux, da terminale e da Python"
 seoTitle: "LLM in locale con Ollama su Linux: terminale e Python"
 description: "Installa Ollama su Linux, scarica un modello e usalo da terminale, via API HTTP con curl e da Python, con output JSON strutturato e il servizio systemd."
 date: 2026-12-30
+lastmod: 2027-01-01
 url: /it/run-a-local-llm-with-ollama-on-linux/
 slug: run-a-local-llm-with-ollama-on-linux
 topic: ai
@@ -307,3 +308,5 @@ userdel ollama
 groupdel ollama
 rm -r /usr/share/ollama
 ```
+
+Se preferisci una finestra di chat al terminale, leggi come collegare a Ollama [Jan o Open WebUI](/it/desktop-gui-for-local-llm-jan-vs-open-webui/).

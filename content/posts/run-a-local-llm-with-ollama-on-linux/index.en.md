@@ -3,6 +3,7 @@ title: "Run a local LLM with Ollama on Linux, from the terminal and Python"
 seoTitle: "Local LLM with Ollama on Linux: terminal and Python"
 description: "Install Ollama on Linux, pull a model and use it from the terminal, over the HTTP API with curl and from Python, with structured JSON output and systemd."
 date: 2026-12-30
+lastmod: 2027-01-01
 url: /run-a-local-llm-with-ollama-on-linux/
 slug: run-a-local-llm-with-ollama-on-linux
 topic: ai
@@ -307,3 +308,5 @@ userdel ollama
 groupdel ollama
 rm -r /usr/share/ollama
 ```
+
+If you prefer a chat window to the terminal, read how to connect [Jan or Open WebUI](/desktop-gui-for-local-llm-jan-vs-open-webui/) to Ollama.

@@ -11,7 +11,7 @@ Stati: `da scrivere`, `bozza` (in attesa di ok), `pubblicato AAAA-MM-GG`.
 |---|---|---|---|---|
 | 1 | Server Debian 13 (Trixie) completo: Nginx, PHP-FPM, MariaDB, Let's Encrypt | linux | Percorso di una richiesta Nginx → PHP-FPM → database | pubblicato 2026-12-21 |
 | 2 | Un LLM in locale con Ollama su Linux, da terminale e da Python | ai | Ollama, modello e applicazione | pubblicato 2026-12-30 |
-| 3 | Una GUI desktop per il tuo LLM locale su Linux: Jan e Open WebUI a confronto | ai | Interfacce, server Ollama, modello e strumenti MCP | da scrivere |
+| 3 | Una GUI desktop per il tuo LLM locale su Linux: Jan e Open WebUI a confronto | ai | Interfacce, server Ollama, modello e strumenti MCP | pubblicato 2027-01-01 |
 | 4 | Backup incrementali e cifrati con restic, con prova di ripristino | linux | Regola 3-2-1 e flusso dei backup | da scrivere |
 | 5 | Da script Python a CLI installabile con uv | programming | Struttura del progetto | da scrivere |
 | 6 | Firewall moderno con nftables | linux | Percorso di un pacchetto tra le catene | da scrivere |
