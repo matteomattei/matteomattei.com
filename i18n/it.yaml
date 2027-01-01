@@ -107,3 +107,12 @@ share_copy: "Copia link"
 share_copied: "Copiato"
 share_copy_failed: "Non sono riuscito a copiare il link"
 share_more: "Altre app…"
+
+# Banner dei cookie (partials/analytics.html)
+consent_label: "Cookie statistici"
+consent_body: "Posso usare i cookie di Google Analytics per capire quali guide vengono lette? Se rifiuti, il sito funziona allo stesso modo."
+consent_more: "Di più sui cookie"
+consent_accept: "Accetta"
+consent_reject: "Rifiuta"
+footer_cookies: "Cookie"
+footer_consent: "Cambia scelta sui cookie"

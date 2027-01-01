@@ -81,6 +81,8 @@ refLinksErrorLevel = "ERROR"
   # Term pages with fewer posts than this (in their language) get
   # noindex,follow and stay out of the sitemap. Use this one value everywhere.
   seoMinTermPosts = 3
+  # Google Analytics 4 measurement ID ("G-..."). Empty: no analytics, no banner.
+  gaMeasurementId = "G-B3TW7FG77T"
 
 [params.author]
   name = "Matteo Mattei"

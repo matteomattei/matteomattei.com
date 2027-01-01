@@ -13,7 +13,7 @@
   body:has(#scarica-il-cv) .post-head__title { font-size: 0; }
   body:has(#download-cv) .post-head__title::after,
   body:has(#scarica-il-cv) .post-head__title::after { content: "Matteo Mattei"; font-size: 2rem; }
-  .skip-link, .masthead, .site-nav, .site-footer, .sidebar,
+  .skip-link, .consent, .masthead, .site-nav, .site-footer, .sidebar,
   .breadcrumbs, .share, .post-help, .related, .post-nav,
   .comments, .comments-elsewhere,
   #download-cv, #download-cv + ul, #scarica-il-cv, #scarica-il-cv + ul { display: none !important; }

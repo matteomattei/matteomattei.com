@@ -72,6 +72,13 @@ internal links, link the post from 1-2 older ones, deploy, `tools/indexnow.sh
 - Include the generated nginx redirects file in the vhost (above).
 - Watch the access logs and Search Console coverage for 8-12 weeks after the migration.
 
+## Analytics
+
+Google Analytics 4 loads only after the visitor accepts the cookie banner.
+Set the measurement ID in `hugo.toml` (`params.gaMeasurementId`); leave it empty
+to remove the script, the banner and the footer links. `hugo server` never loads it.
+The cookie page is `content/cookies/`.
+
 ## Deploy
 
 ```sh
